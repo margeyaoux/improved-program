@@ -9,12 +9,12 @@ This is a repository that contains the improved version of the Distance Calculat
 3. Wait for the output and check it if it is really correct just in case
 
 ## Sample Output
-Enter the value for x1: 12
-Enter the value for y1: 23
-Enter the value for x2: 31
-Enter the value for y2: 12
+Enter the value for x1: 12  
+Enter the value for y1: 23  
+Enter the value for x2: 31  
+Enter the value for y2: 12  
 The distance between the two pairs of coordinates are: 21.95
 
 ## Author
-Name: Margeaux Jheynn D. Campana
+Name: Margeaux Jheynn D. Campana  
 Section: 8 - Sunflower
